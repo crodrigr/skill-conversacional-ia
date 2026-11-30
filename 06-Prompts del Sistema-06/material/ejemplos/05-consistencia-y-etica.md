@@ -59,3 +59,32 @@ El estudiante reconoce los síntomas de un asistente sin manual, nombra tres sal
 ## 🎲 Dinámica: Detecta el síntoma
 
 Se leen tres respuestas de un asistente sin system prompt. El grupo señala qué síntoma muestra cada una.
+
+## ❓ Tres preguntas de repaso
+
+**1.** Menciona tres síntomas de un asistente sin system prompt.
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Desalineación del rol, inconsistencia e invenciones.
+
+</details>
+
+**2.** Nombra tres salvaguardas éticas habituales.
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Veracidad, neutralidad ante sesgos y seguridad o no daño.
+
+</details>
+
+**3.** ¿Cuáles son las tres capas de la defensa en profundidad?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Reglas explícitas en el system prompt, pruebas con casos difíciles y controles fuera del modelo (permisos, límites, revisión humana).
+
+</details>

@@ -62,3 +62,32 @@ El estudiante elige un tipo para un caso nuevo y justifica con al menos un crite
 
 - **Clasifica con tarjetas**: unir origen, idea y tipo de vector con cada modelo.
 - **Tres casos**: votar el tipo recomendado y justificar.
+
+## ❓ Tres preguntas de repaso
+
+**1.** Para sugerir sinónimos en un diccionario sencillo con pocos recursos, ¿qué conviene?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+**Word2Vec** o **GloVe**: trabajan con palabras sueltas y son ligeros.
+
+</details>
+
+**2.** ¿Por qué para clasificar opiniones se recomienda un modelo contextual?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Porque el sentido depende de toda la frase; conviene BERT o un modelo de embeddings de texto.
+
+</details>
+
+**3.** Menciona tres usos y una limitación de los embeddings.
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Usos: búsqueda por significado, recomendación, clasificación, detección de duplicados, base de conocimiento propia. Limitación: heredan sesgos (también dependen del idioma y los datos, y no «entienden»).
+
+</details>

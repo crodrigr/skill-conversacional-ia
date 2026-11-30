@@ -42,3 +42,32 @@ El estudiante explica la idea de Word2Vec, diferencia CBOW de Skip-gram y mencio
 ## 🎲 Dinámica: La palabra oculta
 
 Se proyectan frases con un hueco. Los equipos proponen la palabra (CBOW) y luego, dada una palabra, listan las palabras que suelen rodearla (Skip-gram).
+
+## ❓ Tres preguntas de repaso
+
+**1.** ¿Cómo aprende Word2Vec los vectores?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+**Adivinando palabras** a partir de su contexto, en muchísimas frases.
+
+</details>
+
+**2.** ¿En qué se diferencian CBOW y Skip-gram?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+**CBOW** adivina la palabra del medio a partir del contexto; **Skip-gram** adivina el contexto a partir de la palabra del medio.
+
+</details>
+
+**3.** ¿Cuál es la principal limitación de Word2Vec con la palabra «banco»?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Le asigna **un solo vector fijo**, así que no distingue el asiento de la entidad financiera.
+
+</details>

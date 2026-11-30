@@ -80,3 +80,32 @@ El estudiante completa la plantilla para un asistente ficticio con al menos seis
 ## 🎲 Dinámica
 
 Se completa un apartado en voz alta entre todos (por ejemplo, «restricciones» del asistente de la biblioteca). Se retoma en el **Reto 4** del [taller](../../actividades/talleres/taller-01.md).
+
+## ❓ Tres preguntas de repaso
+
+**1.** Nombra los ocho apartados de la plantilla de contexto.
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Rol del modelo, objetivo, solicitud del usuario, contexto relevante, restricciones, herramientas disponibles, formato esperado y criterios de calidad.
+
+</details>
+
+**2.** ¿Qué partes se dejan fijas y cuáles se recuperan en cada consulta?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Lo estable (rol, reglas) queda fijo; lo que cambia (datos, historial) se recupera.
+
+</details>
+
+**3.** ¿Para qué sirve el apartado «Criterios de calidad»?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Para indicar cómo se evaluará si la respuesta es correcta.
+
+</details>

@@ -62,3 +62,32 @@ El estudiante explica por qué el pedido B funciona mejor e identifica las cinco
 ## 🎲 Dinámica: Pedir mal vs. pedir bien
 
 Se leen los dos pedidos y las dos salidas. El grupo dice qué datos del pedido B cambiaron el resultado. Después, **Arma el prompt**: con tarjetas ordenan las cinco piezas.
+
+## ❓ Tres preguntas de repaso
+
+**1.** ¿Qué es un prompt?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Todo lo que se le entrega al modelo: la instrucción y la información que necesita para responder.
+
+</details>
+
+**2.** ¿Cuáles son las cinco piezas de un buen prompt?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Rol, tarea, contexto, formato y restricciones. Son una lista de verificación: no siempre hacen falta todas.
+
+</details>
+
+**3.** ¿Por qué el pedido B da mejor resultado que «Escribe sobre el café»?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Porque dice quién es el modelo, qué debe escribir, con qué datos, en qué formato y qué evitar.
+
+</details>

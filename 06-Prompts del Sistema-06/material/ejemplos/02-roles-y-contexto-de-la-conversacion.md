@@ -49,3 +49,32 @@ El estudiante marca quién dijo qué en una conversación y explica por qué se 
 ## 🎲 Dinámica: ¿Quién dijo qué? / ¿Qué se reenvía?
 
 Se reparten líneas de una conversación para que los equipos las etiqueten (sistema, usuario, asistente). Luego deciden qué partes del historial reenviar para responder la última pregunta.
+
+## ❓ Tres preguntas de repaso
+
+**1.** ¿Cuáles son los tres roles de una conversación y cuál va primero?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Sistema, usuario y asistente. El sistema va primero; usuario y asistente se alternan después.
+
+</details>
+
+**2.** ¿Por qué se reenvía el historial relevante en cada turno?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Porque el modelo no recuerda por sí mismo; necesita ese contexto para entender preguntas como «¿Y si me paso?» y no contradecirse.
+
+</details>
+
+**3.** ¿Hay que reenviar siempre todo el historial?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+No. Basta con lo relevante o un resumen.
+
+</details>

@@ -47,3 +47,32 @@ El estudiante define system prompt, lo distingue del user prompt, y reconoce qu�
 ## 🎲 Dinámica: El mismo mensaje, dos asistentes / ¿De qué asistente es?
 
 Se leen las dos respuestas sobre el sol y el grupo adivina qué fijó el sistema. Luego se unen cuatro system prompts con su caso de uso.
+
+## ❓ Tres preguntas de repaso
+
+**1.** ¿Qué es un system prompt y qué define?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+La instrucción que se entrega al modelo antes de cualquier mensaje del usuario; define su rol, comportamiento y estilo.
+
+</details>
+
+**2.** ¿Por qué los asistentes A y B responden distinto al mismo mensaje sobre el sol?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Porque tienen system prompts diferentes: uno es un narrador para niños y el otro un asistente científico.
+
+</details>
+
+**3.** Si el usuario normalmente no ve el system prompt, ¿se pueden guardar claves en él?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+No. No es inviolable: puede inferirse o extraerse, así que no debe contener claves, contraseñas ni datos personales.
+
+</details>

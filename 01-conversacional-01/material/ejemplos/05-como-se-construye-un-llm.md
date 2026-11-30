@@ -32,3 +32,32 @@ El estudiante nombra al menos 4 etapas en orden y explica la diferencia entre pr
 ## 🎲 Dinámica
 
 "La receta del LLM": cada equipo ordena las 6 tarjetas y empareja cada etapa con su analogía.
+
+## ❓ Tres preguntas de repaso
+
+**1.** Nombra en orden al menos cuatro etapas para construir un LLM.
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Datos → tokenización → preentrenamiento → ajuste → alineación → evaluación y publicación.
+
+</details>
+
+**2.** ¿Cuál es la diferencia entre **preentrenar** y **ajustar**?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+El preentrenamiento da el conocimiento general del lenguaje (predecir el siguiente token). El ajuste, con ejemplos de conversaciones e instrucciones, hace que responda como asistente.
+
+</details>
+
+**3.** ¿Por qué un modelo puede dar datos desactualizados o con sesgos?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Porque aprende patrones del texto de su entrenamiento, con sus errores y sesgos, y después **no se actualiza solo**.
+
+</details>

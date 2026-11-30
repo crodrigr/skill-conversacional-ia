@@ -67,3 +67,32 @@ El estudiante detecta al menos tres problemas en un contexto defectuoso, propone
 ## 🎲 Dinámica: Diagnostica
 
 Siete tarjetas, cada una con un contexto distinto con un problema. Los equipos nombran el problema y su corrección.
+
+## ❓ Tres preguntas de repaso
+
+**1.** Dos documentos dan plazos distintos para la misma devolución. ¿Qué problema es y cómo se corrige?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Contexto **contradictorio**: hay que resolver la contradicción o definir qué fuente tiene prioridad.
+
+</details>
+
+**2.** ¿Qué es la **trazabilidad**?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Poder decir de dónde viene la información, por ejemplo «Reglamento académico, sección 4.2».
+
+</details>
+
+**3.** ¿Por qué es un error confundir contexto con cantidad de texto?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Porque lo que importa es que sea relevante y suficiente; el texto sobrante suma costo, ruido y confusión.
+
+</details>

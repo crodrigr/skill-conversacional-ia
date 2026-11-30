@@ -67,3 +67,32 @@ El estudiante identifica instrucción, ejemplos y nueva entrada en un prompt few
 ## 🎲 Dinámica: Completa el patrón
 
 Se proyecta un few-shot con la nueva entrada en blanco. Los equipos dicen qué salida esperan y qué formato seguiría el modelo.
+
+## ❓ Tres preguntas de repaso
+
+**1.** ¿Cuáles son las tres partes de un prompt few-shot?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+La instrucción, varios ejemplos (entrada → salida) y la nueva entrada con la salida en blanco.
+
+</details>
+
+**2.** ¿El modelo «aprende» de forma permanente con los ejemplos?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+No. Los usa como contexto de esa conversación; sus parámetros no cambian y en otra conversación hay que incluirlos de nuevo.
+
+</details>
+
+**3.** ¿Por qué este caso necesita few-shot y no basta un ejemplo?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Porque las fronteras entre Positiva, Negativa y Neutra son un criterio propio y un solo caso no puede mostrarlas.
+
+</details>

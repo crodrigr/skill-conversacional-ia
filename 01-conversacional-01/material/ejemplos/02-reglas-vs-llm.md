@@ -29,3 +29,32 @@ Quiero regalarle un libro a mi abuelo que ama el mar pero no sabe leer bien. ¿Q
 ## 🎲 Dinámica
 
 Votación: ¿cuál responde mejor? ¿Cuál es más fácil de controlar?
+
+## ❓ Tres preguntas de repaso
+
+**1.** ¿Por qué el chatbot de reglas responde algo poco útil a la pregunta sobre el abuelo?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Porque solo reconoce las palabras clave que sus autores previeron («libro», «precio», «horario») y no entiende el resto de la consulta.
+
+</details>
+
+**2.** ¿Qué ventaja muestra el asistente con LLM en este ejemplo?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Genera una respuesta nueva que combina lo aprendido sobre libros, el mar y la accesibilidad: libros ilustrados, audiolibros o libros de fotografía.
+
+</details>
+
+**3.** Si la respuesta del LLM suena útil, ¿por qué hay que verificarla?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Porque no garantiza que los títulos o los datos sean reales: puede inventarlos.
+
+</details>

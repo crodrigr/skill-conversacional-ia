@@ -55,3 +55,32 @@ El estudiante identifica agentic workflows, nombra las cuatro funciones y explic
 ## 🎲 Dinámica: ¿Es un agente? / Marca las cuatro funciones
 
 Se leen seis escenarios y el grupo decide cuáles son agentes autónomos. Luego se subrayan, en el system prompt de Banco Aurora, las cuatro funciones.
+
+## ❓ Tres preguntas de repaso
+
+**1.** ¿Qué es un agentic workflow?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Un proceso en el que la IA actúa como agente autónomo: toma decisiones y completa tareas con poca supervisión.
+
+</details>
+
+**2.** Nombra las cuatro funciones del system prompt.
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Definir el alcance, fijar tono y personalidad, marcar límites éticos y gestionar expectativas.
+
+</details>
+
+**3.** ¿Qué podría salir mal si el asistente de Banco Aurora no tuviera límites?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Podría dar recomendaciones personalizadas, inventar datos o predecir el mercado, salirse de su alcance o usar un tono inadecuado.
+
+</details>

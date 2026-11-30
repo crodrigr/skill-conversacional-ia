@@ -81,3 +81,32 @@ El estudiante escribe el prompt de un asistente ficticio con contexto, rol y eje
 ## 🎲 Dinámica
 
 Se usa como modelo del **Reto 4** del [taller](../../actividades/talleres/taller-01.md).
+
+## ❓ Tres preguntas de repaso
+
+**1.** ¿Qué tres cosas se combinan para personalizar el asistente de la tienda?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+El **contexto** del negocio, un **rol** y, si hace falta, **ejemplos** del estilo y criterio deseados.
+
+</details>
+
+**2.** ¿Qué enseñan los ejemplos sobre las preguntas cuyo dato no está en el prompt?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+A reconocer que no se tiene el dato y **derivar** al cliente, en lugar de inventar.
+
+</details>
+
+**3.** Según los datos de la tienda, ¿se puede devolver una camisa comprada hace 20 días?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+No: las devoluciones se aceptan hasta 15 días y con el ticket.
+
+</details>

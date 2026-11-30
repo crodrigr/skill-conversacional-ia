@@ -79,3 +79,32 @@ Según la tarea, la salida puede ser:
 ## 🎲 Dinámica: Armemos el Transformer
 
 Con 6 tarjetas, cada equipo ordena los pasos y lee en voz alta qué hace cada uno con la frase *"El perro corre en el…"*.
+
+## ❓ Tres preguntas de repaso
+
+**1.** En «Me senté en el banco del parque», ¿cómo sabe el modelo que «banco» es un asiento?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Con la **atención**: pondera las palabras del contexto, como «senté» y «parque».
+
+</details>
+
+**2.** ¿Qué es un **embedding**?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Un vector (lista de números) que ubica cada token en un «mapa de significado», donde lo parecido queda cerca.
+
+</details>
+
+**3.** ¿Por qué la misma pregunta puede recibir respuestas distintas?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Porque el modelo genera token a token eligiendo **entre opciones probables**, no siempre la misma.
+
+</details>

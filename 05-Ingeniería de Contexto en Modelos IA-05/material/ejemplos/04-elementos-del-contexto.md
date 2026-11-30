@@ -62,3 +62,32 @@ El estudiante nombra los siete elementos, diferencia historial de memoria y clas
 ## 🎲 Dinámica: ¿De dónde viene cada pieza?
 
 Se reparten tarjetas con piezas del contexto del asistente (reglas, pregunta, notas, preferencia, herramienta...) y los equipos las clasifican en los siete elementos.
+
+## ❓ Tres preguntas de repaso
+
+**1.** Nombra los siete elementos del contexto.
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Instrucciones del sistema, mensaje del usuario, historial, datos externos, memoria, herramientas y estado de la tarea.
+
+</details>
+
+**2.** ¿En qué se diferencian el historial y la memoria?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+El historial son los mensajes anteriores de la conversación; la memoria es información que se conserva entre interacciones, como una preferencia.
+
+</details>
+
+**3.** ¿Para qué sirve el estado de la tarea?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Guarda el avance de un proceso (fase actual, lo aprobado, lo pendiente) para que el modelo no pierda el hilo.
+
+</details>

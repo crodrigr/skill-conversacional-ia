@@ -37,3 +37,32 @@ Posibles respuestas probables: *pan*, *medialunas*, *galletas*. Es poco probable
 ## ✅ Resultado esperado
 
 Un LLM hace esto mismo a gran escala: calcula qué token es **más probable** que siga, según los patrones que vio al entrenarse. No "consulta una enciclopedia".
+
+## ❓ Tres preguntas de repaso
+
+**1.** ¿Cómo se relacionan IA, Machine Learning, Deep Learning y LLM?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Son conjuntos anidados: IA ⊃ Machine Learning ⊃ Deep Learning ⊃ LLM.
+
+</details>
+
+**2.** ¿En qué se diferencia la programación tradicional del Machine Learning?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+En la tradicional, la persona escribe las reglas y el programa da resultados. En Machine Learning se dan ejemplos y resultados, y el sistema deduce las reglas.
+
+</details>
+
+**3.** Al completar «Voy a la panadería a comprar…», ¿cómo elige un LLM la palabra?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Calcula qué token es **más probable** según los patrones vistos en el entrenamiento (por ejemplo, «pan»). No consulta una enciclopedia.
+
+</details>

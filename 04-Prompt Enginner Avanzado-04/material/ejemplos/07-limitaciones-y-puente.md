@@ -50,3 +50,32 @@ El estudiante nombra tres limitaciones del prompting y sabe cuándo pasar a RAG.
 ## 🎲 Dinámica: ¿Prompt o RAG?
 
 Se leen tres situaciones y el grupo decide si basta un buen prompt o se necesita consultar documentos propios.
+
+## ❓ Tres preguntas de repaso
+
+**1.** Nombra tres limitaciones del prompting.
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Tres de estas: ventana de contexto, sensibilidad a la redacción y al orden, variabilidad, alucinaciones y conocimiento ausente.
+
+</details>
+
+**2.** ¿Cuándo se usa **RAG** y cuándo **ajuste fino**?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+RAG cuando el modelo necesita consultar tus datos o documentos; ajuste fino cuando hay que cambiar su comportamiento de fondo.
+
+</details>
+
+**3.** ¿Qué instrucción ayuda a reducir las respuestas inventadas?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Pedir explícitamente «si no sabes, di que no lo sabes» y dar los datos necesarios dentro del prompt. Ayuda, pero no lo garantiza.
+
+</details>

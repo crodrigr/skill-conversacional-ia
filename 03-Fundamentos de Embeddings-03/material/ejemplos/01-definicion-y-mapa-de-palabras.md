@@ -56,3 +56,32 @@ El estudiante define embedding con sus palabras, explica por qué se necesitan n
 ## 🎲 Dinámica: Mapa de palabras
 
 Cada equipo recibe una palabra y el grupo se ubica en el aula (o en la cuadrícula impresa) de modo que **las parecidas queden cerca**. Luego se compara con las coordenadas de la tabla.
+
+## ❓ Tres preguntas de repaso
+
+**1.** ¿Qué es un embedding?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Un **vector** (lista de números) que representa el significado de una palabra, una frase o un documento.
+
+</details>
+
+**2.** En el mapa del ejemplo, ¿qué significa que «perro» y «gato» estén cerca y «avión» lejos?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Que «perro» y «gato» tienen significados parecidos (animales domésticos) y «avión» tiene un significado distinto.
+
+</details>
+
+**3.** ¿Se sabe qué representa cada eje en un modelo real?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+No. Los ejes no tienen un nombre claro y hay cientos o miles de ellos; lo importante es la **cercanía**.
+
+</details>

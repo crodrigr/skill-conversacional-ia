@@ -64,3 +64,32 @@ El estudiante completa los campos de una plantilla para un asistente ficticio y 
 ## 🎲 Dinámica: Completa los campos
 
 Se entrega la plantilla con campos en blanco y la ficha de una sucursal. Los equipos completan `{rol}`, `{tono}` y `{límites}` en voz alta.
+
+## ❓ Tres preguntas de repaso
+
+**1.** ¿Qué es una plantilla de system prompt?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Un system prompt con campos variables que se completan para cada asistente, manteniendo la misma estructura.
+
+</details>
+
+**2.** Entre las sucursales de la biblioteca, ¿qué cambia y qué se mantiene?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Cambian los valores de campos como `{rol}`, `{idioma}` o `{horario}`; la estructura del prompt se mantiene.
+
+</details>
+
+**3.** ¿Cuáles son los tres criterios de calidad?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Especificidad, trazabilidad y defensa en profundidad.
+
+</details>

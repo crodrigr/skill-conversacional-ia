@@ -73,3 +73,32 @@ El estudiante identifica los cuatro componentes en un system prompt y redacta un
 ## 🎲 Dinámica: Completa el objetivo / Mejora el system prompt vago
 
 Se da un objetivo a medias («Eres un asistente…») para completar con lo que **hace y no hace**. Luego se mejora «Ayuda a la gente» añadiendo los cuatro componentes.
+
+## ❓ Tres preguntas de repaso
+
+**1.** ¿Cuáles son los cuatro componentes de un system prompt efectivo?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Definición del objetivo, tono y estilo, restricciones y límites, e instrucciones paso a paso.
+
+</details>
+
+**2.** ¿Qué debe dejar claro la definición del objetivo?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Qué hace el agente y qué **no** hace, para prevenir desvíos.
+
+</details>
+
+**3.** En el prompt de la biblioteca, ¿a qué componente pertenece «si falta información, di “no disponible”»?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+A las restricciones y límites: evita que invente datos.
+
+</details>

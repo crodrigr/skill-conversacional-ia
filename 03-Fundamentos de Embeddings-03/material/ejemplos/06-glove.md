@@ -51,3 +51,32 @@ Con tarjetas de frases cortas, cada equipo cuenta cuántas veces aparecen juntas
 ## 🎲 Dinámica: ¿Cuántos vectores tiene «banco»?
 
 Con Word2Vec o GloVe, "banco" (de parque o de dinero) tiene **un solo vector**. ¿Qué problema trae para entender "me senté en el banco" y "fui al banco a retirar dinero"?
+
+## ❓ Tres preguntas de repaso
+
+**1.** ¿En qué información se basa GloVe para construir los vectores?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+En la **coocurrencia global**: cuántas veces aparecen juntas las palabras en todo el texto.
+
+</details>
+
+**2.** En la tabla del ejemplo, ¿qué comparten «gato» y «perro» y en qué se diferencian?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Comparten contextos como «leche»; se diferencian en «maúlla» (gato) y «ladra» (perro).
+
+</details>
+
+**3.** ¿Qué limitación comparten Word2Vec y GloVe?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Dan un solo vector por palabra y no distinguen sus distintos sentidos.
+
+</details>

@@ -59,3 +59,32 @@ El estudiante revisa una lista de ejemplos con la lista de verificación y corri
 ## 🎲 Dinámica: Caza errores
 
 Se proyecta la lista A. Los equipos marcan cuántos errores encuentran y los nombran con la tabla de errores comunes.
+
+## ❓ Tres preguntas de repaso
+
+**1.** Nombra cuatro cualidades de un buen conjunto de ejemplos.
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Cuatro de estas: variados, correctos, con formato consistente, con un caso límite, equilibrados y breves.
+
+</details>
+
+**2.** ¿Qué pasa si todos los ejemplos son de la categoría «Positiva»?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+El modelo tiende a responder siempre esa categoría.
+
+</details>
+
+**3.** Si los ejemplos no mejoran el resultado, ¿qué conviene hacer antes de añadir más?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Revisar su **calidad**: contradicciones, etiquetas equivocadas, formato distinto o falta de casos difíciles.
+
+</details>

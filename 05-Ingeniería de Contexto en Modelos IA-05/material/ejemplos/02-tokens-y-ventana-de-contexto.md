@@ -51,3 +51,32 @@ El estudiante explica qué es un token, por qué la ventana es limitada y qué o
 ## 🎲 Dinámica: Parte la frase en tokens / ¿Cabe o no cabe?
 
 Los equipos parten una frase en "trozos" y comparan. Luego se muestran tres textos con su número de trozos y una ventana de 50: ¿cuáles caben?
+
+## ❓ Tres preguntas de repaso
+
+**1.** ¿Es un token lo mismo que una palabra?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+No siempre. Puede ser una palabra, una parte de ella o un signo, y los cortes dependen del tokenizador de cada modelo.
+
+</details>
+
+**2.** Menciona tres efectos de enviar muchos tokens.
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Tres de estos: mayor costo, mayor latencia, superar el límite de la ventana y añadir ruido que confunde.
+
+</details>
+
+**3.** Si el reglamento no cabe en la ventana, ¿qué se puede hacer?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Seleccionar la sección relevante, resumir lo extenso o guardarlo fuera y traerlo solo cuando haga falta.
+
+</details>

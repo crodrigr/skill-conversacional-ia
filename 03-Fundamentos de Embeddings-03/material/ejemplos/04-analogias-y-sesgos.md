@@ -46,3 +46,32 @@ El estudiante explica qué muestra la analogía rey/reina, por qué no siempre f
 ## 🎲 Dinámica
 
 Predicción en voz alta: ¿qué creen que dará "perro es a cachorro como gato es a…"? ¿Y si la analogía tuviera un estereotipo? ¿Cómo lo detectarían?
+
+## ❓ Tres preguntas de repaso
+
+**1.** ¿Qué muestra la analogía `rey − hombre + mujer ≈ reina`?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Que el espacio guarda **relaciones**: la «dirección» de una relación se puede aplicar a otra palabra.
+
+</details>
+
+**2.** ¿Por qué se escribe «≈» y no «=»?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Porque es aproximado: se busca un vector **cercano** a un punto, a veces falla y depende del modelo, los datos y el idioma.
+
+</details>
+
+**3.** ¿De dónde salen los sesgos de los embeddings?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+De los textos escritos por personas con los que se entrenan: el modelo refleja sus estereotipos. Por eso hay que revisar los resultados.
+
+</details>

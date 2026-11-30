@@ -82,3 +82,32 @@ El estudiante explica qué datos faltaban en el prompt básico y ubica cada fase
 ## 🎲 Dinámica
 
 Pregunta: «¿qué datos faltaban?». Los equipos listan lo que el modelo necesitaba para responder.
+
+## ❓ Tres preguntas de repaso
+
+**1.** ¿Qué le faltaba al prompt básico «Responde la pregunta del estudiante sobre sus notas»?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Quién es el estudiante, el curso, las notas y pesos, la escala, las reglas y el formato.
+
+</details>
+
+**2.** ¿Qué fases ocurren antes de que el modelo genere la respuesta?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Entrada, análisis de intención, recuperación de contexto, filtrado y priorización, y construcción del contexto.
+
+</details>
+
+**3.** ¿Por qué a un agente no le basta un prompt inicial?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Porque planifica, usa herramientas y mantiene estado, así que su contexto cambia en cada paso.
+
+</details>

@@ -77,3 +77,32 @@ El estudiante explica las seis técnicas con un ejemplo y decide qué se queda d
 ## 🎲 Dinámica: Resume el historial / ¿Dentro o fuera?
 
 Se entrega un historial de 8 mensajes para resumir en 2 líneas. Luego se reparten 8 objetos (manual completo, pregunta actual, resumen, resultados intermedios...) para colocar «dentro» o «fuera».
+
+## ❓ Tres preguntas de repaso
+
+**1.** Una charla de 20 mensajes ya casi no cabe. ¿Qué técnica aplicas?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+**Compresión**: resumir el historial conservando lo importante.
+
+</details>
+
+**2.** ¿En qué consiste la idea de RAG?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+En **recuperar** información externa antes de responder: se buscan fragmentos relevantes, se arma el contexto y se responde con base en ellos.
+
+</details>
+
+**3.** ¿Qué significa **aislar** el contexto?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Guardar fuera lo pesado (documentos completos, resultados intermedios) y mostrar al modelo solo lo necesario.
+
+</details>

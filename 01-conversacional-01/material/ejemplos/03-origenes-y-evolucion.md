@@ -34,3 +34,32 @@ El estudiante sitúa tres hitos en orden (ELIZA → Transformer → ChatGPT) y e
 ## 🎲 Dinámica
 
 Tarjetas de hitos: los equipos las ordenan cronológicamente en 4 minutos.
+
+## ❓ Tres preguntas de repaso
+
+**1.** ¿Qué fue ELIZA y cómo funcionaba?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+El primer chatbot famoso (1966, Joseph Weizenbaum, MIT). Imitaba a un terapeuta reformulando frases con **reglas** escritas a mano.
+
+</details>
+
+**2.** Ordena estos hitos: ChatGPT, ELIZA y el Transformer.
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+ELIZA (1966) → Transformer (2017) → ChatGPT (2022).
+
+</details>
+
+**3.** ¿Qué cambió con el Deep Learning y el Transformer?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Se pasó de **escribir el guion con reglas** a **entrenar un modelo** que aprende de enormes cantidades de texto.
+
+</details>

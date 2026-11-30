@@ -69,3 +69,32 @@ El estudiante explica por qué falló el contexto A y distingue una tarea de pro
 ## 🎲 Dinámica: El mismo pedido, con y sin información / ¿Prompt o contexto?
 
 Se leen los contextos A y B y el grupo dice qué cambió. Luego se votan cinco tareas: «resume este texto» (prompt) o «responde con mis notas» (contexto).
+
+## ❓ Tres preguntas de repaso
+
+**1.** ¿Qué es el contexto de un modelo?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Todo lo que el modelo «ve» antes de responder: instrucciones, mensaje, historial, datos, herramientas y más.
+
+</details>
+
+**2.** ¿Por qué falla el contexto A al explicar la nota de 3.8?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Porque no incluye las notas ni los pesos del curso; el modelo solo puede dar una respuesta genérica.
+
+</details>
+
+**3.** ¿Qué relación hay entre prompt engineering e ingeniería de contexto?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+El prompt engineering (redactar mejores instrucciones) queda **incluido** en la ingeniería de contexto, que diseña todo lo que el modelo ve.
+
+</details>

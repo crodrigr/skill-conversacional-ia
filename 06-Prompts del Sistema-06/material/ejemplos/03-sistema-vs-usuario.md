@@ -55,3 +55,32 @@ El estudiante compara sistema y usuario y explica por qué prevalece el sistema 
 ## 🎲 Dinámica: Conflicto: ¿quién gana?
 
 Se leen cinco choques entre una regla del sistema y una petición del usuario. El grupo vota qué debería hacer el asistente y si la regla es suficiente.
+
+## ❓ Tres preguntas de repaso
+
+**1.** ¿En qué se diferencian el system prompt y el user prompt en autor y frecuencia de cambio?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+El del sistema lo escribe quien construye el asistente y cambia poco; el del usuario lo escribe quien lo usa y cambia en cada turno.
+
+</details>
+
+**2.** El sistema dice «no hables de política» y el usuario pide a quién votar. ¿Qué se espera?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Que prevalezca el sistema: el asistente dice que no puede opinar y ofrece ayuda dentro de su alcance.
+
+</details>
+
+**3.** ¿Está garantizado que el sistema siempre prevalezca?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+No. Un usuario puede insistir o pedir que ignore sus instrucciones; hay que probar las reglas y no depender solo del prompt.
+
+</details>

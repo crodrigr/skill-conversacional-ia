@@ -39,3 +39,32 @@ Regla simple: cada neurona **pasa su señal a la siguiente solo si supera un umb
 ## ✅ Resultado esperado
 
 El grupo comprueba que **nadie programó la regla**: surgió de ajustar volúmenes. Un LLM funciona igual, con **miles de millones** de perillas llamadas **parámetros**.
+
+## ❓ Tres preguntas de repaso
+
+**1.** ¿Qué es un **peso** en una red neuronal?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Un número que indica cuánta importancia tiene cada pista (entrada) para la decisión.
+
+</details>
+
+**2.** ¿Qué ocurre cuando la red se equivoca durante el entrenamiento?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Se compara su respuesta con la correcta y se **suben o bajan los pesos**; el proceso se repite muchas veces.
+
+</details>
+
+**3.** ¿Qué función cumple cada una de las tres capas?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+La de **entrada** recibe la información, las **ocultas** la transforman y la de **salida** entrega el resultado.
+
+</details>

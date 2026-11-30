@@ -40,3 +40,32 @@ El estudiante menciona al menos dos actores, tres usos y una precaución.
 ## 🎲 Dinámica
 
 "Empareja": tarjetas con actores y con usos; los equipos las unen y comentan un uso que les gustaría y una precaución.
+
+## ❓ Tres preguntas de repaso
+
+**1.** Nombra dos actores que participan en la construcción de un LLM y su rol.
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Por ejemplo: los laboratorios y empresas de IA diseñan, entrenan y publican los modelos; las personas evaluadoras revisan respuestas para mejorar utilidad y seguridad. También valen investigadores, ingenieros, la comunidad de código abierto y las empresas usuarias.
+
+</details>
+
+**2.** Menciona tres usos de los LLM.
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Cualquiera de estos: atención al cliente, educación, redacción y resumen, programación, traducción y accesibilidad, búsqueda y análisis de información.
+
+</details>
+
+**3.** ¿Qué precaución exigen los temas de salud, leyes o dinero?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Debe haber **supervisión humana**; además, quien usa el modelo también es responsable.
+
+</details>

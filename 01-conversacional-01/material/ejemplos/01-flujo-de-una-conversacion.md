@@ -79,3 +79,32 @@ En equipos: para cada frase, identifica la **intención** y los **datos (slots)*
 1. *"Necesito una cita con el dentista el martes por la tarde."*
 2. *"¿Cómo estará el clima en Lima este fin de semana?"*
 3. *"Reserva una mesa para cuatro personas hoy a las 9."*
+
+## ❓ Tres preguntas de repaso
+
+**1.** ¿Cómo sabe el asistente a qué te refieres cuando preguntas «¿Y alguna más corta?»?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Porque interpreta el mensaje junto con el **historial**: antes le pediste una película de aventuras, así que «más corta» se refiere a una película de menor duración.
+
+</details>
+
+**2.** ¿Cuál es la diferencia entre la **intención** y los **slots**?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+La intención es **qué quieres lograr** (por ejemplo, pedir comida). Los slots son los **datos** necesarios para hacerlo: producto, tamaño, sabor, día y hora.
+
+</details>
+
+**3.** En el pedido de pizza falta la dirección. ¿Qué pieza decide qué hacer y qué hace?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+La **política de diálogo**: decide el siguiente paso y, en este caso, pregunta «¿A qué dirección la llevamos?».
+
+</details>

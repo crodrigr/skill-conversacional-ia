@@ -45,3 +45,32 @@ El estudiante ordena los pasos texto → tokens → vectores → comparar y expl
 ## 🎲 Dinámica: Completa la frase
 
 Se tapa una palabra de varias frases. Los equipos dicen qué palabras caben. Las que caben comparten contexto, y por eso estarán cerca.
+
+## ❓ Tres preguntas de repaso
+
+**1.** ¿Cuáles son los pasos para pasar de un texto a un vector comparable?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Texto → tokens → un vector por token → combinar en un vector para la frase o el documento.
+
+</details>
+
+**2.** ¿Con qué regla aprende el modelo dónde ubicar las palabras?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Las palabras que aparecen en **contextos parecidos** reciben **vectores cercanos**.
+
+</details>
+
+**3.** ¿Por qué «avión» queda lejos de «perro» y «gato»?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Porque casi nunca aparece en los mismos contextos (mascota, parque, sofá, comida…).
+
+</details>

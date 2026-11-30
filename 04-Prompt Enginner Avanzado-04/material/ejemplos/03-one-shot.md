@@ -73,3 +73,32 @@ El estudiante explica qué fija un ejemplo y reconoce el riesgo de que el modelo
 ## 🎲 Dinámica: ¿Qué copió el modelo? / Elige el mejor ejemplo
 
 Se comparan dos salidas y el grupo señala qué fue copiado del ejemplo. Luego votan cuál de tres ejemplos es el mejor para la tarea.
+
+## ❓ Tres preguntas de repaso
+
+**1.** ¿Qué es el one-shot prompting y qué puede fijar el ejemplo?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Dar **un solo ejemplo** de entrada y salida antes de la tarea real. Fija el formato, el tono o el criterio.
+
+</details>
+
+**2.** ¿Por qué el modelo escribió «martes» si el correo nuevo no tenía fecha?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Porque **copió** el dato del único ejemplo en vez de indicar que faltaba.
+
+</details>
+
+**3.** ¿Cómo se puede corregir ese problema?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Con una instrucción («si falta un dato, escribe *sin dato*») o añadiendo más ejemplos (few-shot).
+
+</details>

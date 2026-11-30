@@ -47,3 +47,32 @@ El estudiante redacta un zero-shot con rol, tarea, contexto y formato, y reconoc
 ## 🎲 Dinámica: ¿Basta con pedirlo? / Mejora el prompt
 
 Se muestran cinco tareas y se vota "basta con pedirlo" o "falta un ejemplo". Luego los equipos mejoran el prompt vago "Hazlo mejor".
+
+## ❓ Tres preguntas de repaso
+
+**1.** ¿Qué es el zero-shot prompting?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Pedir una tarea al modelo **sin darle ningún ejemplo** de cómo se hace.
+
+</details>
+
+**2.** ¿Por qué falla `Clasifica este comentario: "El capuchino llegó tibio."`?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Porque no indica las categorías ni el formato; el modelo no puede adivinar la etiqueta que el negocio necesita.
+
+</details>
+
+**3.** ¿En qué casos suele bastar un zero-shot y en cuáles no?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Basta para traducir, resumir, explicar o reescribir. No suele bastar con formatos propios, criterios del negocio, etiquetas fijas o un tono muy específico.
+
+</details>

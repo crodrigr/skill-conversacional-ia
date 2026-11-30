@@ -45,3 +45,32 @@ El estudiante elige un nivel para un caso nuevo y lo justifica con un criterio.
 ## 🎲 Dinámica: Ordena las tarjetas / votación por caso
 
 Los equipos ordenan las tarjetas de menos a más ayuda (zero → one → few) y votan el nivel de cada caso.
+
+## ❓ Tres preguntas de repaso
+
+**1.** ¿Qué se gana y qué cuesta al pasar de zero-shot a few-shot?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Se gana control sobre el formato y el criterio, a cambio de un prompt más largo (más tokens) y riesgos como ejemplos sesgados o contradictorios.
+
+</details>
+
+**2.** ¿Qué nivel usarías para clasificar quejas como «urgente» o «normal» según reglas de la tienda?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+**Few-shot**, porque hay un criterio propio con fronteras difíciles.
+
+</details>
+
+**3.** ¿Con qué nivel conviene empezar?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Con el **más simple**, y subir solo si hace falta.
+
+</details>

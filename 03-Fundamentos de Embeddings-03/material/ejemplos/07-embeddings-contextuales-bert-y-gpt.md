@@ -55,3 +55,32 @@ El estudiante explica por qué el vector de "banco" es distinto en las dos frase
 
 - **Votación**: ¿el vector de "banco" es el mismo en las dos frases? (No, con BERT o GPT.)
 - **¿Quién lee qué?**: emparejar las tarjetas «ambos lados», «de izquierda a derecha» con BERT y GPT.
+
+## ❓ Tres preguntas de repaso
+
+**1.** ¿Qué es un embedding **contextual**?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+Uno cuyo vector cambia según la frase, porque depende de las palabras que rodean a cada palabra.
+
+</details>
+
+**2.** ¿En qué se diferencian BERT y GPT al leer el texto?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+BERT mira **ambos lados** y se entrena adivinando palabras tapadas; GPT lee **de izquierda a derecha** y se entrena prediciendo lo que sigue.
+
+</details>
+
+**3.** Para comparar frases o documentos, ¿conviene usar directamente las salidas de BERT?
+
+<details>
+<summary>👀 Ver respuesta</summary>
+
+No, dan resultados pobres. Conviene usar modelos pensados para eso, como Sentence-BERT o un modelo de embeddings de texto.
+
+</details>
